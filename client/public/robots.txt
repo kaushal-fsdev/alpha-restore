@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /account
+Disallow: /checkout
+
+# After you buy your domain, add this line with your real address:
+# Sitemap: https://YOUR-DOMAIN/sitemap.xml
