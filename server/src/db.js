@@ -10,6 +10,7 @@ export const pool = mysql.createPool({
   connectionLimit: 10,
   charset: 'utf8mb4',
   dateStrings: true,
+  ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: true } : undefined,
 });
 
 export async function q(sql, params = []) {
