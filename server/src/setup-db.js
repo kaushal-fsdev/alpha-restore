@@ -18,6 +18,7 @@ try {
     password: process.env.DB_PASSWORD || '',
     multipleStatements: true,
     charset: 'utf8mb4',
+    ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: true } : undefined,
   });
   await conn.query(sql);
   await conn.end();
